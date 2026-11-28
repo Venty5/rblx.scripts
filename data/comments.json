@@ -8,6 +8,15 @@
       "avatar": "aef00ac7514e538d159bdd7254c904d2",
       "text": "Test",
       "createdAt": "2026-11-28T13:07:04.767Z"
+    },
+    {
+      "id": "ff3aa529-3c69-4543-b607-8f5ed9fecd46",
+      "script": "Vortex",
+      "userId": "393103010793783316",
+      "username": "Owner",
+      "avatar": "",
+      "text": "live update test",
+      "createdAt": "2026-11-28T13:07:53.103Z"
     }
   ]
 }
