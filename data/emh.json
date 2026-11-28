@@ -40,7 +40,7 @@
       "autoUpdater": "No",
       "section": "Scripts",
       "recommended": false,
-      "private": true
+      "private": false
     },
     {
       "name": "ZekeHub",
