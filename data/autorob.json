@@ -81,7 +81,7 @@
       "autoUpdater": "Yes",
       "section": "AutoRob",
       "recommended": false,
-      "private": false
+      "private": true
     }
   ]
 }
