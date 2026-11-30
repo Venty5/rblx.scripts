@@ -71,7 +71,7 @@
       "price": "Paid",
       "pricing": "",
       "updated": "",
-      "loadstring": "",
+      "loadstring": "loadstring(game:HttpGet(\"https://api.getaura.icu/autorob.lua\"))()",
       "discord": "https://discord.gg/HVKCVhPemK",
       "customTag": "In Beta",
       "customTagColor": "#E9D027B5",
