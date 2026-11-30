@@ -68,7 +68,7 @@
       "detection": "Undetected",
       "keysystem": "Keyless",
       "keylink": "",
-      "price": "Paid",
+      "price": "Free",
       "pricing": "",
       "updated": "",
       "loadstring": "loadstring(game:HttpGet(\"https://api.getaura.icu/autorob.lua\"))()",
