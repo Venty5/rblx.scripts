@@ -13,10 +13,6 @@
     "removed": true
   },
   "1562089516540629086": {
-    "scripts.create": false,
-    "scripts.edit": false,
-    "scripts.delete": false,
-    "scripts.private": false,
-    "admins.manage": false
+    "removed": true
   }
 }
