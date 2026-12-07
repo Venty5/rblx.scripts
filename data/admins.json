@@ -3,13 +3,7 @@
     "removed": true
   },
   "356791815354974208": {
-    "scripts.create": true,
-    "scripts.edit": true,
-    "scripts.delete": true,
-    "scripts.private": true,
-    "admins.manage": true,
-    "users.ban": true,
-    "users.tags": true
+    "removed": true
   },
   "1482750836370313359": {
     "removed": true
