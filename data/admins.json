@@ -1,14 +1,6 @@
 {
   "297930642623037441": {
-    "scripts.create": false,
-    "scripts.edit": false,
-    "scripts.delete": false,
-    "scripts.private": false,
-    "admins.manage": false,
-    "users.ban": false,
-    "users.tags": false,
-    "users.edit": false,
-    "community.edit": false
+    "removed": true
   },
   "356791815354974208": {
     "removed": true
