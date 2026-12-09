@@ -12,16 +12,16 @@
     "removed": true
   },
   "1421918981475795085": {
-    "scripts.create": true,
-    "scripts.edit": true,
-    "scripts.delete": true,
-    "scripts.private": true,
-    "admins.manage": true,
-    "users.ban": true,
-    "users.tags": true,
-    "users.edit": true,
-    "users.delete": true,
+    "scripts.create": false,
+    "scripts.edit": false,
+    "scripts.delete": false,
+    "scripts.private": false,
+    "admins.manage": false,
+    "users.ban": false,
+    "users.tags": false,
+    "users.edit": false,
+    "users.delete": false,
     "users.impersonate": false,
-    "community.edit": true
+    "community.edit": false
   }
 }
