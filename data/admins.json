@@ -31,14 +31,14 @@
     "scripts.create": false,
     "scripts.edit": true,
     "scripts.delete": false,
-    "scripts.private": true,
+    "scripts.private": false,
     "admins.manage": false,
     "users.ban": true,
     "users.tags": false,
     "users.edit": false,
     "users.delete": false,
     "users.impersonate": false,
-    "community.edit": false,
+    "community.edit": true,
     "updatelogs.edit": false,
     "subscription.manage": false
   }
