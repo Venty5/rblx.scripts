@@ -29,7 +29,7 @@
   },
   "1417495228243247174": {
     "scripts.create": false,
-    "scripts.edit": false,
+    "scripts.edit": true,
     "scripts.delete": false,
     "scripts.private": false,
     "admins.manage": false,
