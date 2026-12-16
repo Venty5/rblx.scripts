@@ -31,7 +31,7 @@
     "scripts.create": false,
     "scripts.edit": true,
     "scripts.delete": false,
-    "scripts.private": false,
+    "scripts.private": true,
     "admins.manage": false,
     "users.ban": true,
     "users.tags": false,
