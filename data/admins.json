@@ -26,5 +26,20 @@
   },
   "1451296560708059347": {
     "removed": true
+  },
+  "1417495228243247174": {
+    "scripts.create": true,
+    "scripts.edit": true,
+    "scripts.delete": true,
+    "scripts.private": true,
+    "admins.manage": true,
+    "users.ban": true,
+    "users.tags": true,
+    "users.edit": true,
+    "users.delete": true,
+    "users.impersonate": false,
+    "community.edit": true,
+    "updatelogs.edit": false,
+    "subscription.manage": false
   }
 }
