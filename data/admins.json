@@ -37,6 +37,6 @@
     "users.impersonate": false,
     "community.edit": false,
     "updatelogs.edit": false,
-    "subscription.manage": false
+    "subscription.manage": true
   }
 }
