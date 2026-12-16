@@ -33,7 +33,7 @@
     "scripts.delete": false,
     "scripts.private": false,
     "admins.manage": false,
-    "users.ban": false,
+    "users.ban": true,
     "users.tags": false,
     "users.edit": false,
     "users.delete": false,
