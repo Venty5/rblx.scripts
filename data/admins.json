@@ -25,18 +25,6 @@
     "community.edit": false
   },
   "1451296560708059347": {
-    "scripts.create": false,
-    "scripts.edit": false,
-    "scripts.delete": false,
-    "scripts.private": false,
-    "admins.manage": false,
-    "users.ban": false,
-    "users.tags": false,
-    "users.edit": false,
-    "users.delete": false,
-    "users.impersonate": false,
-    "community.edit": false,
-    "updatelogs.edit": false,
-    "subscription.manage": true
+    "removed": true
   }
 }
