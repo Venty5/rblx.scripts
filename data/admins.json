@@ -27,7 +27,7 @@
     "users.tags": false,
     "users.edit": true,
     "users.delete": false,
-    "users.impersonate": true,
+    "users.impersonate": false,
     "community.edit": true,
     "updatelogs.edit": false,
     "subscription.manage": false,
