@@ -20,17 +20,19 @@
   "1417495228243247174": {
     "scripts.create": false,
     "scripts.edit": true,
-    "scripts.delete": false,
+    "scripts.delete": true,
     "scripts.private": false,
     "admins.manage": false,
     "users.ban": true,
     "users.tags": false,
-    "users.edit": false,
+    "users.edit": true,
     "users.delete": false,
     "users.impersonate": false,
     "community.edit": true,
     "updatelogs.edit": false,
     "subscription.manage": false,
-    "audit.view": false
+    "audit.view": true,
+    "reports.manage": true,
+    "accounts.recover": true
   }
 }
