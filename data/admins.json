@@ -42,7 +42,7 @@
     "scripts.private": false,
     "admins.manage": false,
     "users.ban": false,
-    "users.tags": true,
+    "users.tags": false,
     "users.edit": true,
     "users.delete": false,
     "users.impersonate": false,
