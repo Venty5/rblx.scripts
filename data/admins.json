@@ -38,19 +38,19 @@
   "580371049216999434": {
     "scripts.create": false,
     "scripts.edit": false,
-    "scripts.delete": false,
+    "scripts.delete": true,
     "scripts.private": false,
     "admins.manage": false,
     "users.ban": false,
-    "users.tags": false,
-    "users.edit": false,
+    "users.tags": true,
+    "users.edit": true,
     "users.delete": false,
     "users.impersonate": false,
-    "community.edit": false,
+    "community.edit": true,
     "updatelogs.edit": false,
     "subscription.manage": false,
-    "audit.view": false,
-    "reports.manage": false,
-    "accounts.recover": false
+    "audit.view": true,
+    "reports.manage": true,
+    "accounts.recover": true
   }
 }
